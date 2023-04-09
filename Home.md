@@ -1,4 +1,4 @@
-## Task
+## Задание
 
 Реализовать согласно варианту для задания 2 следующие виды диаграмм:
   * диаграмма вариантов использования, включая пример текстового сценария для одного из вариантов использования
@@ -7,13 +7,14 @@
   * диаграмма последовательности
   * диаграмма компонентов
 
-## Diagrams
+## Диаграммы
 
-### Use-case
+### Диаграмма вариантов использования
 
 ![Use-case diagram of products console application](https://github.com/LisaShymkovich/BSU_TPMP_Lab4_Diagrams/blob/main/UseCase.png)
 
-### Use-case Scenarios
+##### Доктор в консольном приложении может осуществить следующие действия: поиск пациента, просмотр его данных, редактирование данных. 
+### Текстовый сценарий
 
 
 <b id="docs-internal-guid-a808b1ec-7fff-6538-b1ba-9f1d098da5fa" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
@@ -38,21 +39,27 @@
 #### Расширения:
       3.1. Система не находит пациента 
            3.1.1 Система уведомляет об ошибке 
-Возврат сценария на пункт 1
+           3.1.2 Возврат сценария на пункт 1
 
-### Activity
+### Диаграмма деятельности 
 
 ![Activity diagram](https://github.com/LisaShymkovich/BSU_TPMP_Lab4_Diagrams/blob/main/Activity.png)
 
-### Class
+##### Описаны возможные действия, производимые в приложении. Поиск производится сервером и в случае успешного завершения, доктор может перейти на личное дело, интересующего его пациента. В противном случае, его выкинет обратно к поисковому полю. Далее доктор может либо посмотреть личные данные пациента, либо обновить устаревшие данные, которые были предварительно проверены сервером на совпадение типов.
+
+### Диаграмма классов
 
 ![Class diagram of a product](https://github.com/LisaShymkovich/BSU_TPMP_Lab4_Diagrams/blob/main/Class.png)
 
-### Sequence
+##### Описаны объекты с которыми работает наше приложение.
+
+### Диаграмма последовательности
 
 ![Sequence diagram](https://github.com/LisaShymkovich/BSU_TPMP_Lab4_Diagrams/blob/main/Sequence.png)
 
-### Component
+##### Описана последовательность действий, которая описана в диаграмме деятельности.
+
+### Диаграмма компонентов
 
 ![Component diagram](https://github.com/LisaShymkovich/BSU_TPMP_Lab4_Diagrams/blob/main/Component.png)
 
